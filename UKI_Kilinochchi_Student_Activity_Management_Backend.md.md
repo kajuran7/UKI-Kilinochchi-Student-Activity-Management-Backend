@@ -2,8 +2,8 @@
 
 ## Backend Development Assignment
 
-**Assignment Given Date:** 6th June 2026  
-**Submission Deadline:**  11th June 2026 11:59pm
+**Assignment Given Date:** 2nd June 2026  
+**Submission Deadline:**  4th June 2026 11:59pm
 
 **Assignment Type:** Individual Backend Development Assignment  
 **Viva Type:** Individual viva with live demo  
