@@ -495,8 +495,8 @@ Database password
 
 - This is a backend-only assignment.
 - No frontend is required.
-- Assignment given date is **6th June 2026**.
-- Submission deadline is **Thursday night, 11th June 2026**.
+- Assignment given date is **2nd June 2026**.
+- Submission deadline is **Thursday night, 4 th June 2026**.
 - Use MVC folder structure.
 - Use MongoDB Atlas for database storage.
 - Use JWT authentication.
